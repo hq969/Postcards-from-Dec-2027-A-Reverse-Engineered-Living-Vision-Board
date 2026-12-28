@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <rect width="64" height="64" rx="14" fill="#181614"/>
+  <rect x="7" y="7" width="50" height="50" rx="10" fill="none" stroke="#C84B31" stroke-width="2" stroke-dasharray="4 3"/>
+  <text x="32" y="30" text-anchor="middle" font-family="Georgia, serif" font-size="14" font-style="italic" fill="#FAF7F2">Dec</text>
+  <text x="32" y="47" text-anchor="middle" font-family="monospace" font-size="14" font-weight="600" fill="#E69A86">2027</text>
+</svg>

@@ -1,0 +1,159 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" width="1200" height="900">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#D9DFEA"/>
+      <stop offset="45%" stop-color="#E9E6DC"/>
+      <stop offset="100%" stop-color="#F6E5D4"/>
+    </linearGradient>
+    <linearGradient id="m1" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#6B83A3" stop-opacity="0.72"/>
+      <stop offset="100%" stop-color="#B8C4D4" stop-opacity="0.35"/>
+    </linearGradient>
+    <linearGradient id="m2" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#35517A"/>
+      <stop offset="100%" stop-color="#627B9E" stop-opacity="0.88"/>
+    </linearGradient>
+    <linearGradient id="m3" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#1E3150"/>
+      <stop offset="100%" stop-color="#2D466B"/>
+    </linearGradient>
+    <linearGradient id="mist" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#F6F4EE" stop-opacity="0"/>
+      <stop offset="100%" stop-color="#F6F4EE" stop-opacity="0.85"/>
+    </linearGradient>
+    <linearGradient id="cedar" x1="0" y1="0" x2="1" y2="0.4">
+      <stop offset="0%" stop-color="#9A724E"/>
+      <stop offset="55%" stop-color="#B28962"/>
+      <stop offset="100%" stop-color="#8A6442"/>
+    </linearGradient>
+    <linearGradient id="wallLight" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#F7F2E7"/>
+      <stop offset="100%" stop-color="#E4DDD0"/>
+    </linearGradient>
+    <radialGradient id="sunGlow" cx="0.62" cy="0.34" r="0.36">
+      <stop offset="0%" stop-color="#FCE4C8" stop-opacity="0.95"/>
+      <stop offset="40%" stop-color="#F3CEAD" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#F3CEAD" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="paperGrain">
+      <feTurbulence type="fractalNoise" baseFrequency="0.68" numOctaves="3" stitchTiles="stitch" result="noise"/>
+      <feColorMatrix type="matrix" values="1 0 0 0 0  0 1 0 0 0  0 0 1 0 0  0 0 0 0.06 0" in="noise" result="coloredNoise"/>
+      <feComposite operator="in" in="coloredNoise" in2="SourceGraphic" result="clipped"/>
+      <feBlend mode="multiply" in="SourceGraphic" in2="clipped"/>
+    </filter>
+    <clipPath id="windowClip">
+      <rect x="210" y="90" width="780" height="515"/>
+    </clipPath>
+  </defs>
+
+  <!-- Exterior walls -->
+  <rect width="1200" height="900" fill="url(#wallLight)"/>
+
+  <!-- Window landscape -->
+  <g clip-path="url(#windowClip)">
+    <rect x="210" y="90" width="780" height="515" fill="url(#sky)"/>
+    <circle cx="720" cy="272" r="240" fill="url(#sunGlow)"/>
+    <circle cx="720" cy="268" r="56" fill="#FBEADB" opacity="0.9"/>
+
+    <!-- Far indigo ridges -->
+    <path d="M180 390 C310 295 450 285 595 340 C725 388 855 268 1020 315 L1020 620 L180 620 Z" fill="url(#m1)"/>
+    <rect x="210" y="340" width="780" height="100" fill="url(#mist)" opacity="0.55"/>
+
+    <!-- Mid indigo ridges -->
+    <path d="M180 465 C295 380 415 352 540 412 C660 470 790 360 1020 405 L1020 620 L180 620 Z" fill="url(#m2)"/>
+    <rect x="210" y="420" width="780" height="95" fill="url(#mist)" opacity="0.5"/>
+
+    <!-- Foreground dark indigo pines/ridge -->
+    <path d="M180 540 C320 470 460 505 620 472 C765 442 890 488 1020 448 L1020 630 L180 630 Z" fill="url(#m3)"/>
+    <!-- Delicate stylized pine silhouettes -->
+    <path d="M312 505 Q318 468 326 505 Z M330 502 Q335 478 341 502 Z M835 472 Q842 432 850 472 Z M855 475 Q862 444 869 475 Z" fill="#17253D"/>
+    <!-- Mist band -->
+    <rect x="210" y="510" width="780" height="95" fill="url(#mist)" opacity="0.35"/>
+
+    <!-- Geometric shoji screen left overlay -->
+    <g opacity="0.92">
+      <rect x="210" y="90" width="165" height="515" fill="#F4EEE3" opacity="0.62"/>
+      <line x1="265" y1="90" x2="265" y2="605" stroke="#856343" stroke-width="5"/>
+      <line x1="320" y1="90" x2="320" y2="605" stroke="#856343" stroke-width="5"/>
+      <line x1="210" y1="190" x2="375" y2="190" stroke="#856343" stroke-width="5"/>
+      <line x1="210" y1="295" x2="375" y2="295" stroke="#856343" stroke-width="5"/>
+      <line x1="210" y1="400" x2="375" y2="400" stroke="#856343" stroke-width="5"/>
+      <line x1="210" y1="505" x2="375" y2="505" stroke="#856343" stroke-width="5"/>
+      <rect x="372" y="90" width="12" height="515" fill="#6E4F34"/>
+    </g>
+    <!-- Soft morning beam -->
+    <polygon points="384,90 990,90 990,340 384,560" fill="#FFF7EA" opacity="0.16"/>
+  </g>
+
+  <!-- Window wooden frame -->
+  <rect x="210" y="90" width="780" height="515" fill="none" stroke="#6E4F34" stroke-width="18"/>
+  <rect x="190" y="70" width="820" height="24" fill="#5E422B"/>
+
+  <!-- Warm sun shadows on right wall -->
+  <polygon points="990,90 1200,200 1200,660 990,605" fill="#EDE4D5" opacity="0.55"/>
+
+  <!-- Subtle tatami floor -->
+  <rect x="0" y="605" width="1200" height="295" fill="#CFC4AE"/>
+  <polygon points="180,605 1020,605 1200,900 0,900" fill="#DDD3BF"/>
+  <polygon points="410,605 980,605 1120,900 540,900" fill="#F4EFE4" opacity="0.38"/>
+
+  <!-- Low Cedar Reading Table -->
+  <rect x="180" y="675" width="840" height="44" rx="4" fill="url(#cedar)"/>
+  <rect x="180" y="719" width="840" height="12" fill="#785638"/>
+  <rect x="240" y="731" width="38" height="118" fill="#6C4B30"/>
+  <rect x="922" y="731" width="38" height="118" fill="#6C4B30"/>
+  <ellipse cx="600" cy="848" rx="410" ry="18" fill="#8C7F6B" opacity="0.28"/>
+
+  <!-- Tablecloth runner -->
+  <polygon points="470,675 760,675 790,715 440,715" fill="#ECEAE1" opacity="0.72"/>
+
+  <!-- Prussian Indigo Ceramic Teapot -->
+  <g transform="translate(525, 578)">
+    <!-- Handle -->
+    <path d="M20 40 C-18 35 -18 82 22 78" fill="none" stroke="#1E3659" stroke-width="10" stroke-linecap="round"/>
+    <!-- Spout -->
+    <path d="M115 45 C140 42 146 28 156 26 C158 34 150 62 115 68 Z" fill="#23416B"/>
+    <!-- Body -->
+    <ellipse cx="68" cy="64" rx="54" ry="38" fill="#264673"/>
+    <ellipse cx="62" cy="54" rx="34" ry="18" fill="#3B6194" opacity="0.35"/>
+    <!-- Lid -->
+    <ellipse cx="68" cy="28" rx="28" ry="8" fill="#1C3456"/>
+    <circle cx="68" cy="19" r="7" fill="#2F5485"/>
+    <!-- Subtle steam wisps -->
+    <path d="M158 18 Q166 -4 154 -22 Q144 -38 156 -56" fill="none" stroke="#F6F4EE" stroke-width="3" stroke-linecap="round" opacity="0.65"/>
+  </g>
+
+  <!-- Two indigo tea cups -->
+  <g transform="translate(705, 636)">
+    <rect x="0" y="0" width="44" height="40" rx="10" fill="#264673"/>
+    <ellipse cx="22" cy="4" rx="21" ry="5" fill="#E6E1D6"/>
+    <ellipse cx="22" cy="5" rx="16" ry="3.5" fill="#C29C5A" opacity="0.7"/>
+  </g>
+  <g transform="translate(765, 646)">
+    <rect x="0" y="0" width="38" height="32" rx="8" fill="#1D365A"/>
+    <ellipse cx="19" cy="4" rx="18" ry="4" fill="#E6E1D6"/>
+    <ellipse cx="19" cy="4.5" rx="13" ry="3" fill="#C29C5A" opacity="0.7"/>
+  </g>
+
+  <!-- Open unlined sketchbook + cedar pencil -->
+  <g transform="translate(275, 648)">
+    <polygon points="0,28 190,28 210,12 20,12" fill="#E6DFD2"/>
+    <polygon points="0,28 96,28 106,12 18,12" fill="#F8F5EE"/>
+    <polygon points="96,28 190,28 210,12 106,12" fill="#F3EEE4"/>
+    <line x1="96" y1="28" x2="106" y2="12" stroke="#CBC1AE" stroke-width="2"/>
+    <!-- Pencil -->
+    <rect x="135" y="19" width="84" height="5" rx="2" transform="rotate(-8 135 19)" fill="#C08F57"/>
+    <polygon points="216,8 225,10 218,15" fill="#22252A"/>
+  </g>
+
+  <!-- Single bright persimmon fruit on linen coaster -->
+  <g transform="translate(862, 636)">
+    <ellipse cx="24" cy="40" rx="34" ry="7" fill="#E4DDD0"/>
+    <ellipse cx="24" cy="24" rx="22" ry="18" fill="#C95A2E"/>
+    <ellipse cx="18" cy="18" rx="9" ry="6" fill="#E07D4F" opacity="0.55"/>
+    <path d="M16 9 Q24 2 32 9 Q24 14 16 9 Z" fill="#3B5340"/>
+  </g>
+
+  <!-- Subtle grain overlay -->
+  <rect width="1200" height="900" fill="transparent" filter="url(#paperGrain)" opacity="0.9"/>
+</svg>
